@@ -13,6 +13,9 @@ public class LABUIIProductManagerGitLab {
         
         Producto producto = new Producto("Monitor",3500);
         producto.imprimirInformacion();
+        
+        double nuevoPrecio = producto.calcularDescuento(15);
+        System.out.println("Precio con 15% descuento : $" + nuevoPrecio);
     }
     
 }
